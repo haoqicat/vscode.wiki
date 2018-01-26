@@ -17,4 +17,18 @@
 }
 ```
 
-这样配置就写死了。
+这样配置就写死了。每次打开 code 都是好看的 nord 主题了。
+
+### 隐藏活动栏
+
+最右侧的 activity bar ，活动栏挺占地方的。所以我选择隐藏掉，打开 user settings ，添加
+
+```json
+    "workbench.activityBar.visible": false
+```
+
+这样活动栏就看不到了。用一组快捷键呼出上面的功能：
+
+- Shift-Cmd-E：文件浏览器
+- Shift-Cmd-D：调试器
+- Shift-Cmd-F；搜索界面
