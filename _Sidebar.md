@@ -1,5 +1,6 @@
 - [安装](1-install)
 - [定制主题](2-theme)
+- [备份配置文件](settings)
 - [命令行终端工作流](term)
 - [Git 工作流](git)
 - [Search 工作流](search)
