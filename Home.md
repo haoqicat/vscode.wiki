@@ -14,3 +14,15 @@ open .
 这样文件浏览器中可以看到 code 的图标。拖拽到 dock 上。
 
 以后就可以通过点 dock 图标来打开 code 了。另外一种比较方便的方式就是用 Alfred 中执行 `open Desktop` 打开系统上的某个位置，文件浏览器中看到项目文件夹，用鼠标拖拽到 dock 上的 code 图标上，也能打开项目，这个方式也挺实用的。
+
+### 添加系统命令
+
+```
+➜  ~ cd ~/bin
+➜  bin ls
+➜  bin ln -s ~/Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin/code
+```
+
+程序包里是有可执行命令 code 的，不过默认命令行找不着，所以到系统上命令的查找文件夹之一，也就是用户主目录下的 bin 中，创建一下符合链接。
+
+重启命令行，就可以用 code 命令打开项目了。
