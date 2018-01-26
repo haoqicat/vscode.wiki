@@ -32,3 +32,13 @@
 - Shift-Cmd-E：文件浏览器
 - Shift-Cmd-D：调试器
 - Shift-Cmd-F；搜索界面
+
+### 隐藏 minimap
+
+打开用户设置页面，右侧搜索 minimap ，可以看到 minimap 默认设置为 true ，也就是显示。
+
+```
+"editor.minimap.enabled": false
+```
+
+右侧内容拷贝，添加都左侧，并且改为 false ，即可隐藏 minimap 。
