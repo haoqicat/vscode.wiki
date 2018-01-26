@@ -1,2 +1,7 @@
 - [安装](1-install)
 - [定制主题](2-theme)
+- [命令行终端工作流](term)
+- [Git 工作流](git)
+- [Search 工作流](search)
+- [配置自动补齐](complete)
+- [支持 React 项目](react)
