@@ -1,8 +1,6 @@
 # 安装
 
-[官网首页](https://code.visualstudio.com/)点 download for Mac 即可。
-
-解压，拖拽到 ~/Applications 文件夹。这样如果系统上安装了 Alfred 的话，就可以通过 code 命令去呼出了。
+[官网首页](https://code.visualstudio.com/)点 download for Mac 。 解压，拖拽到 ~/Applications 文件夹。这样如果系统上安装了 Alfred 的话，就可以通过 code 命令去呼出了。
 
 ### 添加 docker 图标
 
@@ -18,11 +16,10 @@ open .
 ### 添加系统命令
 
 ```
-➜  ~ cd ~/bin
-➜  bin ls
-➜  bin ln -s ~/Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin/code
+~ cd ~/bin
+ln -s ~/Applications/Visual\ Studio\ Code.app/Contents/Resources/app/bin/code
 ```
 
-程序包里是有可执行命令 code 的，不过默认命令行找不着，所以到系统上命令的查找文件夹之一，也就是用户主目录下的 bin 中，创建一下符合链接。
+程序包里是有可执行命令 code 的，不过默认命令行找不着，所以到系统上命令的查找文件夹之一，也就是用户主目录下的 bin 中，创建一下符号链接。
 
 重启命令行，就可以用 code 命令打开项目了。
